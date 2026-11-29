@@ -10,8 +10,9 @@ the fork, change visibility, disable workflows or move consumer pins.
 
 Product CLI/GUI repair is owned by
 [conductor-next PR #48](https://github.com/edithatogo/conductor-next/pull/48).
-That draft restores the npm-to-Python bridge and fixes VS Code argument routing,
-but still requires compiled-output/native/package/hosted qualification. Duplicating
+That draft restores the npm-to-Python bridge and fixes VS Code argument routing.
+Its normal compiler output and focused tests were regenerated after the execution
+environment returned; native/package/hosted qualification remains open. Duplicating
 that source patch here would add another implementation owner before the boundary
 is resolved.
 

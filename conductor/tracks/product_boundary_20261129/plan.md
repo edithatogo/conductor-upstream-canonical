@@ -21,7 +21,14 @@ and final-tree runtime checks were not executed. Ordinary GitHub source APIs
 preserve the unchanged base tree; no workflow, package, source implementation,
 upstream relationship or consumer pin is changed.
 
+After restoration, this exact documentation source at `e8fa78a` was fetched into
+a separate worktree. The repository documentation validator passed across 205
+Markdown files with 1,339 warnings; new-track local links and the committed diff's
+whitespace check passed. No runtime behaviour was changed or qualified in this
+fork by those checks.
+
 The product's six Node tests, 19 Python CLI tests and temporary-repository launcher
-smoke were completed before that interruption, with independent source review.
-Those results belong to the product candidate; they are not a test result for
-this fork or evidence that this documentation phase is complete.
+smoke passed again after restoration, and its tracked compiler output was
+regenerated normally. Those results belong to product PR #48, now at source
+`8a217630cdc1ba72504d2ca319efbab17d89af81`; they are not native GUI/package
+acceptance or evidence that this fork's documentation phase is complete.
