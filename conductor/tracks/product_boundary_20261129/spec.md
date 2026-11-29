@@ -74,3 +74,7 @@ Existing security/dependency PRs keep their owners. The first reversible step is
 this ownership/acceptance record plus the bounded product draft. Reverting these
 documentation changes restores the prior planning record without changing code
 or consumers. Retirement and publishing remain separately gated.
+
+The [plan](plan.md) also records a bounded repair to the existing CSL documentation
+workflow and validator. That repair restores a gate that could not parse; it
+does not move product logic into this fork or change upstream/consumer pins.
