@@ -44,7 +44,13 @@ See individual track folders for detailed implementation history.
 
 ## Active Tracks
 
-None - All tracks complete!
+The historical tracks above are complete; fork/product qualification is active.
+
+- [~] **Track: Preserve upstream provenance and qualify product consolidation**
+*Link: [./conductor/tracks/product_boundary_20261129/](./tracks/product_boundary_20261129/)*
+
+See the [specification](./tracks/product_boundary_20261129/spec.md) and
+[plan](./tracks/product_boundary_20261129/plan.md).
 
 ---
 
